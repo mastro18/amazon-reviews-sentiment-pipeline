@@ -73,3 +73,7 @@ Typical outputs include:
 - Data loading uses streaming plus fixed-size sampling, so analyses are sample-based and may vary across runs.
 - Results depend on selected categories and thresholds (for example, low-rated/high-volume filter rules).
 - Sentiment is lexicon-based (VADER) and may not capture all domain-specific context.
+
+## Contributors
+
+https://github.com/sdi2200200
